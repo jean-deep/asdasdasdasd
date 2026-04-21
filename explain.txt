@@ -1,0 +1,3 @@
+para pruebas contra el endpoint, permite agregar los headers
+actualmente no puedo probar valores aleatorios pero lo incluyo mañana con gemini, mostrando en el monitor qué valor se uso, para iterar entre con y sin factura
+luego, agregar lista de facturas por identificador para probar en automatico
