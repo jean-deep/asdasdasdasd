@@ -1,0 +1,103 @@
+curl --location 'https: //dev.deepcompany.com/dev_services/local/closure_order' \
+endpoint de facturas
+--header 'x-apikey-local: 66cde735cfbbe916db590513' \
+--header 'Content-Type: application/json' \
+--header 'Cookie: PHPSESSID=igqn70ll5e8t39l0dknghakmr3' \
+--data-raw '{
+    "_id": "69de78caf8fe131d42ea162e",
+    identificador del pago en base de datos, debe coincidir para que funcione
+    "user": {
+        "_id": "69b319fa9ff3ff7af366ec7d",
+        "id": 1527,
+        "identification_number": "",
+        "name": "cajero",
+        "last_name": "",
+        "email": "demo@deepcompany.com",
+        "username": "demo",
+        "type": 1,
+        "profile": 2,
+        "position": 4
+    },
+    "client": {},
+    "items": [
+        {
+            "_id": "69de78bdf8fe131d42ea1628",
+            "id_product": 966825,
+            "sku": "test-001",
+            "name": "Tarifa Plana",
+            "id_product_type": 11,
+            "interval": 24,
+            "expiration_min": 1,
+            "expiration": true,
+            "price": 4.31,
+            "tax_rate": 0.16,
+            "prefix": 260414,
+            "code": "260414020163",
+            "control": 1,
+            "number": 1545,
+            "open_date": "14/04/2026 13:26",
+            "id_device": "66cb947b87aaa32e34b89839",
+            "status": true,
+            "id_company_variation": 4703,
+            "id_depot_key": "66cb947b87aaa32e34b89839",
+            "id_depot": null,
+            "id_product_ticket": 1,
+            "sync": true,
+            "duration": 1,
+            "quantity": 1,
+            "base": 4.31,
+            "tax": 0.69,
+            "total": 5,
+            "entry_date": "14/04/2026",
+            "entry_hour": "13:26",
+            "close_date": "14/04/2026 13:26",
+            "digital": false
+        }
+    ],
+    "total": {
+        "subtotal": 4.31,
+        "igtf": 0,
+        "tax": 0.69,
+        "total": 5,
+        "ref_subtotal": 0.01096074071210737,
+        "ref_igtf": 0,
+        "ref_tax": 0.0017547357520543122,
+        "ref_total": 0.01,
+        "paid": 5,
+        "missing": 0,
+        "change": 0,
+        "ref_paid": 0.012715476464161683,
+        "ref_missing": -0.0027154764641616827,
+        "ref_change": 0.0027154764641616827,
+        "change_trade": null,
+        "factor": 393.2216
+    },
+    "payments": [
+        {
+            "id": 8,
+            "type": 1,
+            "amount": 5,
+            "reference": "",
+            "payment_date": "2026-04-14 01:26",
+            "currency": 5,
+            "status": 1,
+            "phone": ""
+        }
+    ],
+    "order_date": "2026-04-14T17:26:34.674+0000",
+    "id_closure": "69c92fbfb1635873e474d3cf",
+    "id_record_status": 1,
+    "sync": true,
+    "id_company_variation": 4703,
+    "id_depot_key": "69c55c3087aaa38365a22eaa",
+    "id_depot": null,
+    "number": 499,
+    "control": 1,
+    "checksum": "qAIRXENuGZxvJ8vZHoQmph5T_lAWltbJHiRtgrmiQ6zJLh741kRW2HhVNAT4VLJEP4c7DZQkyqPoB1GNhaPfBKoUdnPsjedbVrCEpOfIlCkwt-M3XivWh6KJyyyGe2ATiyN56AuDp-bzUdaR5lgJ3kmVt2LoUxrbZ-Szm8zu30nQxI8v_LRz6DNSGfG5y5JtvihZDtkyiZMq-oH_gufqZx8RSiI8Xs_EUKDxb3bIa9yBM0pGQZr9gavRyS4EZrKI0ZFrTFhQSe_vyYY2AwIJGeezW-ZKIdNPR4RRYHrkDs0yWhT0A4L5owoMo8MR-bwgHdFE_oaxVc35A7IcL8YX3y8oPTcK_hrX-_cSdlmzubQ_QNCOE3qd_KbZfqwXxkiK46D9wk-T2GVzl9XvRmEVwjcRXoO0fN4XkpZuAwIHupeuKgMxVz7kRdDk0E87KHJoKqmv0f1hPfUC8K0I-DJaVDb8oEdHUq4FDIsgnMeK3XamIIR4ORPrGoFYH-5k1l8g7nB2BXGsD_Yx97JRrmeBuGNEKAmJzmKgJgw393gtL9uUrRRrXSIDp8HuxIzB-7UN2G8TVsgOr8wBOjAXTDHomZpiiQgZtbZ7vu1MKPo0LXhq2500XP6_l77W9cwu0UPyNtP_KWweFQtAF-IVuqlL6QCXwiMl2C0V3a8tzy5Im1hJTQFXJXZ6KCNfjAgX_a9Byw2W2b2PRnEzYQIS25q3BE3PZz8_QeBM_kY2kDM6CAYcFccP2TQMYPtiT-F2t4Y8QTDTSy9cJcIC6x19wu1lmj6YxfbXxLUyU34mH2FvWI1ZjcDAnb_ZsNn9yYAq3u9zVnyYGjD1VQoK-cu_1qqi-zLNJuwY66HEEYoCINUUp-_uYHYNkWZ0gJ7XaOz1Rd9-b21DZjV1AHK2isnozwQOpL9NUREjDH9SGO-R2OEhkLlwdOONQLRSUkV-7kldarf2s-R8b-c9mEZ9fGBtIJ6V3YWo_rehQV-yND04uejNyVBoMWX0ozq7LMhlID46wJ8FnloavbpHqvYjyr2ewD853hNiKeiBSO-7L2e4Wo0apkh3ZLLzp2-l5dC-MlMjGClfz_38pjdc_NVEfQ121cxZRot9YxsQz2Tl1UptPNhUmBgKr39PGVNoMFlTAu9FqyWU0jJ9PVGmMO2lpiuyKlkFgYNDcoZpZut_2RW-Jd9avVghDUkXVipac60FbjcC7QhxvHsEhcHyCYMR3F-EAicRJbrYmjUcKamRsQKRSc6AlGt-fx7i4-1iuNWraf3MUsVL1isgmnZpJV1Z-tvBu4K5WlXmj9t08fU1pLfDtZZkUVXdAyT8g7hiWoShRHE5mxhgSJnoel1QxilMTcm4bk_NiUTaKOaVbnJbKYa36mYOkP0cK6akm1Wg_nz0uihBTUTqrQPJqdRqGyB4Yt54aePkn7uAdIPOUTF2LTgEVbhDuPaRlG-GTKnTZ-fQfL5XbqSHKQhRoG3s5cdBDtPedJOeGJDAUaspNMxJ1QtSM7bi52ACY3QI4ZQLLVP_Up9qIh5sTaVpn8btlFB9zxt0wCmC9CwXGbBmM0Werdd_fyPINOroRCaiFLyeUJpP0QsHjb-Ps-SwdFX6pRbPpAeM8lIYEn-ngsxVkrYEEPwF0Sa_yzkbFrm1p18kKYqPdrnsQq3gJZX7QS6Xd96PmiieNNyl5UydaG5dYjMaogauKerPpe4XqrQSneTmOrUiT1z9_gMuMLxm2ioF4auFL8OnEonZfxGluLC1Uy_RDNIW5Ch4GVhHCYRdfZ97vDXiGaUaeDJrSJHspxlpfp3hJMcahFdX1Oh8CZHzpBhouBWQVB0GHEeN9lftbYgsKso1mx1yyDkhsXDlAlcX6TxMKaua8bp4XnpYIIYMSzF9_5BDX1hOvaPNAmMu6VgjSzOsP-0V_Dp06iwl8W-_ZKbNCPOAsH8qTCU3t3g17A79FSwGnm9iGtPnYIH2A1DX5AaCZzZws40vxds6130-XYrE5Rj0kP8QbA==",
+    "invoice": {
+        "serial": "EOO9000001",
+        "number": "",
+        "date": "132644",
+        "time": "260414"
+    }
+}'
